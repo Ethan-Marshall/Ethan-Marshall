@@ -1,16 +1,16 @@
-Ethan Marshall
+# Ethan Marshall
 
-Independent Security Researcher / Founder of FRACTUREDSTACK
+*Independent Security Researcher / Founder of FRACTUREDSTACK*
 
-About
+## About
 
 I'm an independent security researcher focused on understanding software through its underlying architecture, behavior and failure conditions.
 
 My interests center on binary vulnerability research, reverse engineering, software internals and the engineering of effective research environments.
 
-I founded "FRACTUREDSTACK" (https://github.com/FRACTUREDSTACK) as an independent security research publication and laboratory dedicated to technical investigation, experimentation and reproducible research.
+I founded [FRACTUREDSTACK](https://github.com/FRACTUREDSTACK) as an independent security research publication and laboratory dedicated to technical investigation, experimentation and reproducible research.
 
-Research interests
+## Research interests
 
 - Native binary vulnerability research
 - Reverse engineering and binary analysis
@@ -20,28 +20,29 @@ Research interests
 - Windows and Linux internals
 - Research tooling, automation and infrastructure
 
-Technical environments
+## Technical environments
 
 My technical interests span Windows and Linux, with an emphasis on native software analysis, debugging, reproducible environments and research infrastructure.
 
 I'm particularly interested in developing systematic workflows that connect initial observations with deeper technical understanding.
 
-FRACTUREDSTACK
+## FRACTUREDSTACK
 
-Understanding software through failure.
+**Understanding software through failure.**
 
 FRACTUREDSTACK serves as the institutional home for my independent research, technical publications, experiments and research engineering projects.
 
-Discipline| Focus
-Research| Vulnerability investigations and technical analysis
-Field Notes| Experimentation, observations and lessons learned
-Engineering| Tooling, automation and infrastructure
-Guides| Technical methodologies and educational resources
-Perspectives| Analysis and commentary
+| Discipline | Focus |
+| --- | --- |
+| Research | Vulnerability investigations and technical analysis |
+| Field Notes | Experimentation, observations and lessons learned |
+| Engineering | Tooling, automation and infrastructure |
+| Guides | Technical methodologies and educational resources |
+| Perspectives | Analysis and commentary |
 
-"Explore FRACTUREDSTACK on GitHub" (https://github.com/FRACTUREDSTACK) · "Visit the publication" (https://fracturedstack.dev)
+[Explore FRACTUREDSTACK on GitHub](https://github.com/FRACTUREDSTACK) · [Visit the publication](https://fracturedstack.dev)
 
-Research philosophy
+## Research philosophy
 
 I value technical rigor, intellectual curiosity, reproducibility, transparency and responsible disclosure.
 
@@ -49,6 +50,6 @@ My objective is not simply to identify where software fails, but to understand w
 
 ---
 
-Documenting the process, not just the results.
+*Documenting the process, not just the results.*
 
-"Website" (https://fracturedstack.dev) · "LinkedIn" (https://www.linkedin.com/in/ethannmarshall/) · "X" (https://x.com/FRACTUREDSTACK) · "YouTube" (https://www.youtube.com/@FRACTUREDSTACK)
+[Website](https://fracturedstack.dev) · [LinkedIn](https://www.linkedin.com/in/ethannmarshall/) · [X](https://x.com/FRACTUREDSTACK) · [YouTube](https://www.youtube.com/@FRACTUREDSTACK)
