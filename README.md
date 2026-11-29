@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-carbon-chalk.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-paper-ink.png">
+  <img alt="Ethan Marshall — Independent security researcher and founder of FRACTUREDSTACK" src="assets/banner-paper-ink.png">
+</picture>
+
 # Ethan Marshall
 
 *Independent Security Researcher / Founder of FRACTUREDSTACK*
