@@ -6,11 +6,11 @@
 
 # Ethan Marshall
 
-*Independent Security Researcher / Founder of FRACTUREDSTACK*
+*Software Security Researcher / Founder of FRACTUREDSTACK*
 
 ## About
 
-I'm an independent security researcher focused on understanding software through its underlying architecture, behavior and failure conditions.
+I'm a security researcher focused on understanding software through its underlying architecture, behavior and failure conditions.
 
 My interests center on binary vulnerability research, reverse engineering, software internals and the engineering of effective research environments.
 
@@ -36,7 +36,7 @@ I'm particularly interested in developing systematic workflows that connect init
 
 **Understanding software through failure.**
 
-FRACTUREDSTACK serves as the institutional home for my independent research, technical publications, experiments and research engineering projects.
+FRACTUREDSTACK serves as the institutional home for my research, technical publications, experiments and research engineering projects.
 
 | Discipline | Focus |
 | --- | --- |
