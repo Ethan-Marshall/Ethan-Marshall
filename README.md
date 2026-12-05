@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-carbon-chalk.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-paper-ink.png">
-  <img alt="Ethan Marshall — Independent security researcher and founder of FRACTUREDSTACK" src="assets/banner-paper-ink.png">
+  <img alt="Ethan Marshall — Software security researcher and founder of FRACTUREDSTACK" src="assets/banner-paper-ink.png">
 </picture>
 
 # Ethan Marshall
@@ -12,14 +12,15 @@
 
 I'm a security researcher focused on understanding software through its underlying architecture, behavior and failure conditions.
 
-My interests center on binary vulnerability research, reverse engineering, software internals and the engineering of effective research environments.
+My interests center on binary vulnerability research, reverse engineering, exploitation research, software internals and research engineering.
 
-I founded [FRACTUREDSTACK](https://github.com/FRACTUREDSTACK) as an independent security research publication and laboratory dedicated to technical investigation, experimentation and reproducible research.
+I founded [FRACTUREDSTACK](https://github.com/FRACTUREDSTACK) as an independent software security research publication and laboratory dedicated to technical investigation, experimentation and reproducible research.
 
 ## Research interests
 
 - Native binary vulnerability research
-- Reverse engineering and binary analysis
+- Static and dynamic reverse engineering
+- Exploitation research and exploitability analysis
 - Memory corruption and software failure conditions
 - Fuzzing, crash triage and root-cause analysis
 - Patch diffing and vulnerability analysis
@@ -30,7 +31,7 @@ I founded [FRACTUREDSTACK](https://github.com/FRACTUREDSTACK) as an independent 
 
 My technical interests span Windows and Linux, with an emphasis on native software analysis, debugging, reproducible environments and research infrastructure.
 
-I'm particularly interested in developing systematic workflows that connect initial observations with deeper technical understanding.
+I'm particularly interested in developing systematic workflows that connect initial observations with deeper technical understanding, from identifying anomalous behavior to investigating its underlying cause.
 
 ## FRACTUREDSTACK
 
@@ -40,9 +41,9 @@ FRACTUREDSTACK serves as the institutional home for my research, technical publi
 
 | Discipline | Focus |
 | --- | --- |
-| Research | Vulnerability investigations and technical analysis |
+| Research | Vulnerability investigations, binary analysis and exploitation research |
 | Field Notes | Experimentation, observations and lessons learned |
-| Engineering | Tooling, automation and infrastructure |
+| Engineering | Research tooling, automation and infrastructure |
 | Guides | Technical methodologies and educational resources |
 | Perspectives | Analysis and commentary |
 
